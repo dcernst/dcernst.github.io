@@ -29,6 +29,7 @@ title: Course Materials
 Below is the task sequence for the course. I will incrementally add to this as we go.
 
 - [Enumerative Combinatorics]({{site.baseurl}}/teaching/mat526f26/Combinatorics.pdf) (PDF). *Note:* This PDF should be an accessible document. Please let me know if there are any issues.
+- [Final Exam]({{site.baseurl}}/teaching/mat526f26/526FinalExam-Fall2026.pdf) (PDF). Due by 5pm on **Thursday, December 10, 2026**.
 - Cards sets for combinatorial structures.  Each PDF contains 27 cards.  *Note:* My memory is that there is at least one error that someone mentioned to me that I forgot to fix. Maybe there is a duplicate card or an incorrect rank. If you find the error, please let me know!
     - [Ballot Paths]({{site.baseurl}}/teaching/mat526f26/BallotPaths.pdf)
     - [Binary Strings]({{site.baseurl}}/teaching/mat526f26/BinaryStrings.pdf)

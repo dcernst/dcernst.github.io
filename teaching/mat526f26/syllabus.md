@@ -432,7 +432,7 @@ Nandor Sieben, Monika Keindl, and I received a [TRAIL AI grant](https://in.nau.e
 </blockquote>
 
 ### Final Exam ###
-There will be a cumulative Final Exam at the end of the semester, which may consist of both an in-class portion and a take-home portion. The in-class portion of the final exam will be on **Wednesday, December 9** at 7:30-9:30AM. The Final Exam is worth 20% of your final course grade.
+The cumulative final exam will be entirely take-home and is due by **5pm on Thursday, December 10, 2026**. The final exam is worth 20% of your final course grade.
 
 <blockquote>
 <p>I must not fear.<br />
@@ -480,7 +480,7 @@ In summary, your final grade will be determined by your scores in the following 
 <tr>
 <td>Final Exam</td>
 <td style="text-align: center;">20%</td>
-<td>7:30-9:30am on Wednesday, December 9, 2026</td>
+<td>Take-home exam due by 5pm on Thursday, December 10, 2026</td>
 </tr>
 </tbody>
 </table>
