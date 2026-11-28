@@ -6,6 +6,13 @@ extra_css: /css/ai-mathematics.css
 
 <article class="ai-mathematics__item">
 <span class="ai-mathematics__tag">Weekly digest</span>
+<h3><a href="{{ site.baseurl }}/ai-mathematics/2026-11-28/">22–28 November 2026</a></h3>
+<p class="ai-mathematics__meta">Authorship, collaborative understanding, and proof exposition</p>
+<p>Six items on authorship and accountability, a collaborative GRH project, Euler proof exposition, and three embedded videos: Numberphile discussions with Jon Keating and James Maynard and a 3Blue1Brown catch-up from the previous week.</p>
+</article>
+
+<article class="ai-mathematics__item">
+<span class="ai-mathematics__tag">Weekly digest</span>
 <h3><a href="{{ site.baseurl }}/ai-mathematics/2026-11-21/">15–21 November 2026</a></h3>
 <p class="ai-mathematics__meta">Proof verification, research responsibility, and teacher preparation</p>
 <p>Six items on scrutiny of major proof announcements, AI-assisted elliptic-curve searches, mathematical understanding, teacher development, and professional debate, including an embedded Numberphile video on Yang–Mills.</p>
