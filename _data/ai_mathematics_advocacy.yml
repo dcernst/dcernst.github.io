@@ -1,3 +1,13 @@
+- id: clay-human-understanding
+  issue: "2026-12-05"
+  issue_label: 29 November–5 December 2026
+  category: Mathematics advocacy · Institutional position
+  title: Millennium Prize Problems update
+  source: Clay Mathematics Institute
+  date: "4 December 2026"
+  url: https://www.claymath.org/news/millennium-prize-problems-update/
+  summary: Responding to the Riemann hypothesis announcement, Clay reaffirms that the Millennium Prize Problems are intended to deepen human understanding and stimulate new mathematical structures and methods. It distinguishes the announcement of a formally verified result from the work of achieving rigorous human understanding, and defends an unhurried evaluation process grounded in correctness and broad acceptance. The statement does not announce a prize award.
+  talking_point: A major mathematics institution explicitly treats understanding, explanation, and sustained evaluation as enduring goals alongside formal proof verification. This supports preserving faculty time and student training for those activities. It is an institutional statement of mathematical purpose, not an empirical estimate of staffing needs or a guarantee of returns on investment.
 - id: academy-ai-enabled-world
   issue: "2026-10-31"
   issue_label: 25–31 October 2026
