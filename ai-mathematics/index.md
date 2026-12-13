@@ -6,6 +6,13 @@ extra_css: /css/ai-mathematics.css
 
 <article class="ai-mathematics__item">
 <span class="ai-mathematics__tag">Weekly digest</span>
+<h3><a href="{{ site.baseurl }}/ai-mathematics/2026-12-12/">6–12 December 2026</a></h3>
+<p class="ai-mathematics__meta">Research announcements, assessment evidence, and mathematical credit</p>
+<p>Four items on a wave of mathematical announcements, evidence for AI-assisted assessment, research training, and an embedded Numberphile discussion of mathematical prizes.</p>
+</article>
+
+<article class="ai-mathematics__item">
+<span class="ai-mathematics__tag">Weekly digest</span>
 <h3><a href="{{ site.baseurl }}/ai-mathematics/2026-12-05/">29 November–5 December 2026</a></h3>
 <p class="ai-mathematics__meta">Human understanding, complexity theory, and learning</p>
 <p>Five items on Clay’s renewed emphasis on human understanding, VP versus VNP, an explanation-focused competition, learner motivation, and an embedded Numberphile interview with Martin Bridson. Clay’s statement joins the advocacy collection.</p>
