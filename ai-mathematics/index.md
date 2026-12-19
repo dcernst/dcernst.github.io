@@ -6,6 +6,13 @@ extra_css: /css/ai-mathematics.css
 
 <article class="ai-mathematics__item">
 <span class="ai-mathematics__tag">Weekly digest</span>
+<h3><a href="{{ site.baseurl }}/ai-mathematics/2026-12-19/">13–19 December 2026</a></h3>
+<p class="ai-mathematics__meta">Proof transparency, mathematical understanding, and doctoral training</p>
+<p>Four items on how mathematicians read AI-generated proofs, what labs should disclose, and how one department brought students and faculty together to discuss AI.</p>
+</article>
+
+<article class="ai-mathematics__item">
+<span class="ai-mathematics__tag">Weekly digest</span>
 <h3><a href="{{ site.baseurl }}/ai-mathematics/2026-12-12/">6–12 December 2026</a></h3>
 <p class="ai-mathematics__meta">Research announcements, assessment evidence, and mathematical credit</p>
 <p>Four items on a wave of mathematical announcements, evidence for AI-assisted assessment, research training, and an embedded Numberphile discussion of mathematical prizes.</p>
