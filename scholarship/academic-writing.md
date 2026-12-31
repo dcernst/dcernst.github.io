@@ -40,11 +40,9 @@ You can find a recent version of my curriculum vitae [here]({{site.baseurl}}/sch
 
 ## Submitted
 
-3. D.C. Ernst, T.J. Hitchman, M. Jones, and S. Yoshinobu. Who trains the trainers? A process for supporting systemic change. [Book Chapter]
-2. B.J. Benesh, D.C. Ernst, M. Meyer, S.K. Salmon, and N. Sieben. Impartial geodetic removing games on graphs. [[arXiv:2606.05483](http://arxiv.org/abs/2606.05483)]
+2. D.C. Ernst, T.J. Hitchman, M. Jones, and S. Yoshinobu. Who trains the trainers? A process for supporting systemic change. [Book Chapter]
 1. J. Barnes, J. Breland, D.C. Ernst, R. Perry. Braid graphs in simply-laced triangle-free Coxeter systems are median. [[arXiv:2408.16839](https://arxiv.org/abs/2408.16839)]
-{: .publication-list .publication-list-s role="list" reversed="reversed" start="3"}
-
+{: .publication-list .publication-list-s role="list" reversed="reversed" start="2"}
 
 ## Books
 Below is a list of textbooks that I have written to be used with an [inquiry-based learning](http://maamathedmatters.blogspot.com/2013/05/what-heck-is-ibl.html) (IBL) approach.
@@ -58,6 +56,7 @@ Below is a list of textbooks that I have written to be used with an [inquiry-bas
 
 ## Journal Articles
 
+27. B.J. Benesh, D.C. Ernst, M. Meyer, S.K. Salmon, and N. Sieben. Impartial geodetic removing games on graphs. Accepted to *Discrete Appl. Math.* [[arXiv:2606.05483](http://arxiv.org/abs/2606.05483)]
 26. B.J. Benesh, D.C. Ernst, M. Meyer, S.K. Salmon, and N. Sieben. Impartial geodetic removing games on grid graphs. Accepted to *Games of No Chance*. [[arXiv:2505.08655](http://arxiv.org/abs/2505.08655)]
 25. G. Cerbai, A. Claesson, D.C. Ernst, and H. Golab. Pattern-avoiding Cayley permutations via combinatorial species. *Australas. J. Combin.*, 94(2), 267–299, 2026. [[arXiv:2407.19583](https://arxiv.org/abs/2407.19583)] [[ePrint](https://ajc.maths.uq.edu.au/pdf/94/ajc_v94_p267.pdf)]
 24. M. Baltushkin, D.C. Ernst, and N. Sieben. Isomorphism Theorems for Impartial Combinatorial Games. *Discrete Math. Lett.* 16, 2025. [[arXiv:2505.04919](https://arxiv.org/abs/2505.04919)] [[ePrint](https://www.dmlett.com/archive/v16/DML25_v16_pp59-66.pdf)]
@@ -84,7 +83,7 @@ Below is a list of textbooks that I have written to be used with an [inquiry-bas
 3. D.C. Ernst. Diagram calculus for a type affine *C* Temperley-Lieb algebra, I. *J. Pure Appl. Alg.* 216(11), 2012. [[arXiv:0910.0925](http://arxiv.org/abs/0910.0925)] [[ePrint](https://www.sciencedirect.com/science/article/pii/S0022404912001016)]
 2. T. Boothby, J. Burkert, M. Eichwald, D.C. Ernst, R.M. Green, and M. Macauley. On the cyclically fully commutative elements of Coxeter groups. *J. Algebraic Combin.* 36(1), 2012. [[arXiv:1202.6657](http://arxiv.org/abs/1202.6657)] [[ePrint](https://link.springer.com/article/10.1007/s10801-011-0327-z)]
 1. D.C. Ernst. Non-cancellable elements in type affine *C* Coxeter groups. *Int. Electron. J. Algebra* 8, 2010. [[arXiv:0910.0923](http://arxiv.org/abs/0910.0923)] [[ePrint](http://www.ieja.net/files/papers/volume-8/Volume-7--2010/14-V8-2010.pdf)]
-{: .publication-list .publication-list-j role="list" reversed="reversed" start="26"}
+{: .publication-list .publication-list-j role="list" reversed="reversed" start="27"}
 
 
 ## Book Chapters
